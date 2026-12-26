@@ -11,3 +11,7 @@ Freigegebene Versionen finden Sie nach der Veröffentlichung unter [Releases](ht
 ## Updates
 
 Für bereits eingerichtete Systeme verwenden Sie die Updatefunktion des KNX-Alarmservers. Das Updatepaket allein ist kein Installationsprogramm für die Ersteinrichtung.
+
+## Download prüfen
+
+Vergleichen Sie die SHA-256-Prüfsumme des heruntergeladenen Programmpakets mit dem Eintrag in `SHA256SUMS.txt` derselben Version. Bei einer Abweichung verwenden Sie die Datei bitte nicht und kontaktieren Sie den Support.
