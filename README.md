@@ -1,17 +1,14 @@
 # KNX-Alarmserver · Arvelaro Systems
 
-Mit dem KNX-Alarmserver behalten Sie die Meldungen Ihrer KNX-Anlage im Blick.
+[**Aktuellen Erstinstaller für Raspberry Pi (Debian 13, ARM64) herunterladen**](https://github.com/ArvelaroSystems/KNX-Alarmserver/releases/latest/download/knx-alarmserver-installer-arm64.run)
 
-[Produkt und Funktionen](https://arvelaro.com/knx-alarmserver/) · [Support](mailto:info@arvelaro.com)
+## Hauptfunktionen
 
-## Downloads
-
-Freigegebene Versionen finden Sie nach der Veröffentlichung unter [Releases](https://github.com/ArvelaroSystems/KNX-Alarmserver/releases). Die automatisch erzeugten Archive „Source code“ enthalten nur die Dateien dieses Dokumentationsbereichs.
-
-## Updates
-
-Für bereits eingerichtete Systeme verwenden Sie die Updatefunktion des KNX-Alarmservers. Das Updatepaket allein ist kein Installationsprogramm für die Ersteinrichtung.
-
-## Download prüfen
-
-Vergleichen Sie die SHA-256-Prüfsumme des heruntergeladenen Programmpakets mit dem Eintrag in `SHA256SUMS.txt` derselben Version. Bei einer Abweichung verwenden Sie die Datei bitte nicht und kontaktieren Sie den Support.
+- **KNX-Anbindung und ETS-Import** – Empfangen Sie Telegramme direkt aus Ihrer KNX-Anlage und übernehmen Sie Gruppenadressen aus ETS.
+- **Alarmmatrix** – Legen Sie für jede Meldung Auslöser, Grenzwerte und Priorität fest.
+- **Alarmierung und Quittierung** – Behalten Sie aktive Störungen im Dashboard im Blick, lassen Sie sich per E-Mail benachrichtigen und quittieren Sie Meldungen.
+- **Ereignisprotokoll** – Verfolgen Sie, wann eine Störung auftrat, wann sie endete und wer sie quittiert hat.
+- **Benutzerverwaltung** – Vergeben Sie individuelle Zugänge und steuern Sie die Berechtigungen über Rollen.
+- **Mehrsprachige Oberfläche** – Jede Person kann für ihr Konto aus zehn Sprachen wählen.
+- **Optionale Statusanzeige** – Zeigen Sie Systemwerte direkt auf einem Display am Raspberry Pi an.
+- **Kostenlose Nutzung und Updates** – Nutzen Sie dauerhaft bis zu fünf Meldungen ohne Registrierung. Softwareupdates sind für alle Lizenzstufen kostenlos.
